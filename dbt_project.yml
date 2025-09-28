@@ -37,3 +37,4 @@ models:
 tests:
   demo:
     +severity: error
+    +store_failures: true
